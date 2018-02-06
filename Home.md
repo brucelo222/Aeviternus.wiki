@@ -22,6 +22,19 @@ ABS(action battle system)
 BGM and SFX  
 
  
+**Incoming New Features for 152**
+* Basic Storyline
+* Basic fetch quests
+* Enhancing some maps
+* Map populated with enemies
+* Skill usage for enemies
+* Enemy Sprites
+* Map connection between the maps
+* Revamped Menu Screen (coded)
+
+
+
+
 **Basic Ai**
 * -Enemy aggro
 * -Enemy skills and attack 
