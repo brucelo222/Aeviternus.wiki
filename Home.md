@@ -21,9 +21,10 @@ A hero awakens in the world of Vastumia. Having no former memory of his past, he
 ABS(action battle system)  
 BGM and SFX  
 
- 
+/////////////////////////////////////////////////////////////////////////////////////////////
+
 **Incoming New Features for 152**
-* Basic Storyline
+* Basic Storyline 
 * Basic fetch quests
 * Enhancing some maps
 * Map populated with enemies
@@ -31,8 +32,10 @@ BGM and SFX
 * Enemy Sprites
 * Map connection between the maps
 * Revamped Menu Screen (coded)
+* EXP Curve
 
 
+////////////////////////////////////////////////////////////////////////////////////////////
 
 
 **Basic Ai**
