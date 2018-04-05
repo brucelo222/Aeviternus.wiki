@@ -24,6 +24,7 @@ BGM and SFX
 /////////////////////////////////////////////////////////////////////////////////////////////
 
 **Incoming New Features for 152**
+* Game Website using Django Framework
 * Basic Storyline 
 * Basic fetch quests
 * Enhancing some maps
