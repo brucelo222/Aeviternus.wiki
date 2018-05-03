@@ -1,12 +1,12 @@
-Welcome to the Aeviternus wiki!
+Welcome to the Aeviternus Website wiki!
 
-**Aeviternus**
+**Aeviternus Website**
 
 **1. Introduction**  
-Here you will see our wiki page which includes our overview of our project such as core features, add-on features, and requirements. You will also see our plot of our game as will as a scope description.
+Here you will see our wiki page which includes our overview of our Website such as core features, add-on features, and requirements.
 
 **1.1 Purpose**  
-The purpose of this wiki page is to give a detailed description of our requirements for our game Aeviternus. As you navigate through our wiki you will gain a better understanding of our game as will as the plot of our game.  
+The purpose of this wiki page is to give a detailed description of our requirements for our website Aeviternus. As you navigate through our wiki you will gain a better understanding of our website.  
 
 **1.2 Scope**  
 Aeviternus is a 2-D action role playing game, that is similar to classic games such as Secret of Mana and The Legend of Zelda. You will be playing as the Hero and venture out into the world of Vastumia.
