@@ -1,6 +1,6 @@
-Welcome to the Aeviternus wiki!
+Welcome to the Aeviternus Game wiki!
 
-**Aeviternus**
+**Aeviternu Game**
 
 **1. Introduction**  
 Here you will see our wiki page which includes our overview of our project such as core features, add-on features, and requirements. You will also see our plot of our game as will as a scope description.
