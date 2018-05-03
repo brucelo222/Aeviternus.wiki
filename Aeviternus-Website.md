@@ -1,3 +1,63 @@
+Welcome to the Aeviternus wiki!
+
+**Aeviternus**
+
+**1. Introduction**  
+Here you will see our wiki page which includes our overview of our project such as core features, add-on features, and requirements. You will also see our plot of our game as will as a scope description.
+
+**1.1 Purpose**  
+The purpose of this wiki page is to give a detailed description of our requirements for our game Aeviternus. As you navigate through our wiki you will gain a better understanding of our game as will as the plot of our game.  
+
+**1.2 Scope**  
+Aeviternus is a 2-D action role playing game, that is similar to classic games such as Secret of Mana and The Legend of Zelda. You will be playing as the Hero and venture out into the world of Vastumia.
+
+
+**Plot:**  
+A hero awakens in the world of Vastumia. Having no former memory of his past, he is but one of many "Calyx" that has been brought to Vastumia from another world. In order to free the world from Tian and his minions, the hero must fulfill a legend that has been past down in Vastumia: a "Hero of Hope" will rise from the "Calyx" and restore peace to Vastumia, but is there something more hidden behind the scenes in Vastumia, what is this Law of Vastumia? 
+
+
+**Core features:**
+
+ABS(action battle system)  
+BGM and SFX  
+
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+**Incoming New Features for 152**
+* Game Website using Django Framework
+* Basic Storyline 
+* Basic fetch quests
+* Enhancing some maps
+* Map populated with enemies
+* Skill usage for enemies
+* Enemy Sprites
+* Map connection between the maps
+* Revamped Menu Screen (coded)
+* EXP Curve
+
+
+////////////////////////////////////////////////////////////////////////////////////////////
+
+
+**Basic Ai**
+* -Enemy aggro
+* -Enemy skills and attack 
+* -Enemy drop lists
+*  -Exp and money drop rate
+
+**2D maps and dungeons**
+* maps and dungeons populated with monsters with (basic ai)
+* puzzles and treasure loot
+
+
+**Add On Features:**
+* Character customization  
+* Class changes
+* Stat Points
+Skill system
+ * -Learn skills and equip them
+Story/lore
+
 **Functional Requirements**  
 _2.Game System Functions_
 
