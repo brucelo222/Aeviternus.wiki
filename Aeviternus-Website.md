@@ -30,7 +30,7 @@ _2.Working Aeviternus Website_
 _Functional Requirement 2.1_ 
 
 **ID:FR1**  
-Title: Login(user)
+Title: Viewing the Website
 
 Desc: The website should allow for registered or unregistered users to view the home, about, and contact page.
 
