@@ -10,6 +10,7 @@ The purpose of this wiki page is to give a detailed description of our requireme
 
 
 **Core features:**
+About Page
 Developer Blog Posts
 User Login and Registration
 User Profile Creation
@@ -96,11 +97,19 @@ Title: Contact Form Submission
 Desc: The User should be able to fill out a contact form whether or not they are a registered user. This information should be stored in the Django admin server. The allowed fields are name, email, phone number, and content message.
 DEP: None
 
+_Functional Requirement 2.9_
+
+**ID:FR9**  
+Title: About Page  
+
+Desc: The User should be able to view the about page where information about the 4 main characters in the game are displayed and can see the characters in their own box with lore enhancements. The characters are the main hero, Veritas, Silvia, and Eslaf.
+DEP: None
+
 **3.Website Non-Functional Requirements**
 
 _Non-Functional Requirement 3.1_
 
-**ID:NFR9**    
+**ID:NFR10**    
 
 Title: Web Page Load Times    
 Desc: The website pages should load quickly for the user and allow the user to move around pages quickly and with ease.
